@@ -9,9 +9,9 @@
 
 > **Category:** Algorithms
 
-> Decision trees split data using feature rules that improve prediction purity.
+> Random forests combine many decision trees to improve generalization.
 
-_Last Updated: 28 November 2026_
+_Last Updated: 29 November 2026_
 
 <!--END_SECTION:ai-fact-->
 
