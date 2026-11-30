@@ -9,9 +9,9 @@
 
 > **Category:** Algorithms
 
-> Random forests combine many decision trees to improve generalization.
+> Gradient boosted trees build trees sequentially to correct earlier mistakes.
 
-_Last Updated: 29 November 2026_
+_Last Updated: 30 November 2026_
 
 <!--END_SECTION:ai-fact-->
 
