@@ -9,9 +9,9 @@
 
 > **Category:** Algorithms
 
-> Gradient boosted trees build trees sequentially to correct earlier mistakes.
+> Support vector machines seek a boundary with the widest class margin.
 
-_Last Updated: 30 November 2026_
+_Last Updated: 01 December 2026_
 
 <!--END_SECTION:ai-fact-->
 
