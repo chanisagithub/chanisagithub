@@ -9,9 +9,9 @@
 
 > **Category:** Algorithms
 
-> Support vector machines seek a boundary with the widest class margin.
+> K-nearest neighbors predicts using the labels of nearby training examples.
 
-_Last Updated: 01 December 2026_
+_Last Updated: 03 December 2026_
 
 <!--END_SECTION:ai-fact-->
 
