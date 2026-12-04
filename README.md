@@ -9,9 +9,9 @@
 
 > **Category:** Algorithms
 
-> K-nearest neighbors predicts using the labels of nearby training examples.
+> Naive Bayes applies Bayes' theorem with simplified independence assumptions.
 
-_Last Updated: 03 December 2026_
+_Last Updated: 04 December 2026_
 
 <!--END_SECTION:ai-fact-->
 
