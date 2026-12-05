@@ -9,9 +9,9 @@
 
 > **Category:** Algorithms
 
-> Naive Bayes applies Bayes' theorem with simplified independence assumptions.
+> Linear regression models a continuous target as a weighted sum of features.
 
-_Last Updated: 04 December 2026_
+_Last Updated: 05 December 2026_
 
 <!--END_SECTION:ai-fact-->
 
