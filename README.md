@@ -9,9 +9,9 @@
 
 > **Category:** Algorithms
 
-> Linear regression models a continuous target as a weighted sum of features.
+> Logistic regression estimates probabilities for classification tasks.
 
-_Last Updated: 05 December 2026_
+_Last Updated: 06 December 2026_
 
 <!--END_SECTION:ai-fact-->
 
