@@ -7,11 +7,11 @@
 
 ### 🧠 AI Insight
 
-> **Category:** Algorithms
+> **Category:** Clustering
 
-> Logistic regression estimates probabilities for classification tasks.
+> K-means groups points by assigning them to nearby centroids.
 
-_Last Updated: 06 December 2026_
+_Last Updated: 07 December 2026_
 
 <!--END_SECTION:ai-fact-->
 
