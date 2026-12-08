@@ -9,9 +9,9 @@
 
 > **Category:** Clustering
 
-> K-means groups points by assigning them to nearby centroids.
+> Hierarchical clustering builds nested groups of similar data points.
 
-_Last Updated: 07 December 2026_
+_Last Updated: 08 December 2026_
 
 <!--END_SECTION:ai-fact-->
 
