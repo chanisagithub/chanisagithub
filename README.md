@@ -9,9 +9,9 @@
 
 > **Category:** Clustering
 
-> Hierarchical clustering builds nested groups of similar data points.
+> DBSCAN can find clusters with irregular shapes and mark outliers.
 
-_Last Updated: 08 December 2026_
+_Last Updated: 09 December 2026_
 
 <!--END_SECTION:ai-fact-->
 
