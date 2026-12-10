@@ -7,11 +7,11 @@
 
 ### 🧠 AI Insight
 
-> **Category:** Clustering
+> **Category:** Dimensionality Reduction
 
-> DBSCAN can find clusters with irregular shapes and mark outliers.
+> PCA projects data onto directions that explain the most variance.
 
-_Last Updated: 09 December 2026_
+_Last Updated: 10 December 2026_
 
 <!--END_SECTION:ai-fact-->
 
