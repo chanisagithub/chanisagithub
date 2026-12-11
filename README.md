@@ -9,9 +9,9 @@
 
 > **Category:** Dimensionality Reduction
 
-> PCA projects data onto directions that explain the most variance.
+> t-SNE is often used to visualize high-dimensional data in two dimensions.
 
-_Last Updated: 10 December 2026_
+_Last Updated: 11 December 2026_
 
 <!--END_SECTION:ai-fact-->
 
