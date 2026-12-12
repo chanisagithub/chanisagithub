@@ -9,9 +9,9 @@
 
 > **Category:** Dimensionality Reduction
 
-> t-SNE is often used to visualize high-dimensional data in two dimensions.
+> UMAP is a technique for visualizing and reducing high-dimensional data.
 
-_Last Updated: 11 December 2026_
+_Last Updated: 12 December 2026_
 
 <!--END_SECTION:ai-fact-->
 
