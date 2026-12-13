@@ -7,11 +7,11 @@
 
 ### 🧠 AI Insight
 
-> **Category:** Dimensionality Reduction
+> **Category:** Computer Vision
 
-> UMAP is a technique for visualizing and reducing high-dimensional data.
+> Convolution filters slide across images to detect local patterns.
 
-_Last Updated: 12 December 2026_
+_Last Updated: 13 December 2026_
 
 <!--END_SECTION:ai-fact-->
 
