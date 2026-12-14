@@ -9,9 +9,9 @@
 
 > **Category:** Computer Vision
 
-> Convolution filters slide across images to detect local patterns.
+> Pooling layers reduce spatial size while preserving important visual signals.
 
-_Last Updated: 13 December 2026_
+_Last Updated: 14 December 2026_
 
 <!--END_SECTION:ai-fact-->
 
