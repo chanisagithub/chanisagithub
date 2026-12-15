@@ -9,9 +9,9 @@
 
 > **Category:** Computer Vision
 
-> Pooling layers reduce spatial size while preserving important visual signals.
+> Vision transformers apply transformer ideas to image patches.
 
-_Last Updated: 14 December 2026_
+_Last Updated: 15 December 2026_
 
 <!--END_SECTION:ai-fact-->
 
