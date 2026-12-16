@@ -9,9 +9,9 @@
 
 > **Category:** Computer Vision
 
-> Vision transformers apply transformer ideas to image patches.
+> Face recognition systems compare learned representations of facial features.
 
-_Last Updated: 15 December 2026_
+_Last Updated: 16 December 2026_
 
 <!--END_SECTION:ai-fact-->
 
