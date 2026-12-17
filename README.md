@@ -9,9 +9,9 @@
 
 > **Category:** Computer Vision
 
-> Face recognition systems compare learned representations of facial features.
+> Pose estimation predicts key body points such as elbows, knees, and shoulders.
 
-_Last Updated: 16 December 2026_
+_Last Updated: 17 December 2026_
 
 <!--END_SECTION:ai-fact-->
 
