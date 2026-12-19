@@ -9,9 +9,9 @@
 
 > **Category:** Speech AI
 
-> Automatic speech recognition converts spoken audio into text.
+> Text-to-speech systems synthesize spoken audio from written text.
 
-_Last Updated: 18 December 2026_
+_Last Updated: 19 December 2026_
 
 <!--END_SECTION:ai-fact-->
 
