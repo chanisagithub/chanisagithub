@@ -9,9 +9,9 @@
 
 > **Category:** Speech AI
 
-> Text-to-speech systems synthesize spoken audio from written text.
+> Speaker diarization identifies who spoke when in an audio recording.
 
-_Last Updated: 19 December 2026_
+_Last Updated: 20 December 2026_
 
 <!--END_SECTION:ai-fact-->
 
