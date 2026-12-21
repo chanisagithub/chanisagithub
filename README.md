@@ -9,9 +9,9 @@
 
 > **Category:** Speech AI
 
-> Speaker diarization identifies who spoke when in an audio recording.
+> Wake word detection listens for a short phrase before activating an assistant.
 
-_Last Updated: 20 December 2026_
+_Last Updated: 21 December 2026_
 
 <!--END_SECTION:ai-fact-->
 
