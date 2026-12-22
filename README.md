@@ -7,11 +7,11 @@
 
 ### 🧠 AI Insight
 
-> **Category:** Speech AI
+> **Category:** Robotics
 
-> Wake word detection listens for a short phrase before activating an assistant.
+> Robots use perception, planning, and control to act in physical environments.
 
-_Last Updated: 21 December 2026_
+_Last Updated: 22 December 2026_
 
 <!--END_SECTION:ai-fact-->
 
