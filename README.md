@@ -9,9 +9,9 @@
 
 > **Category:** Robotics
 
-> Robots use perception, planning, and control to act in physical environments.
+> Simultaneous localization and mapping helps robots build maps while tracking position.
 
-_Last Updated: 22 December 2026_
+_Last Updated: 23 December 2026_
 
 <!--END_SECTION:ai-fact-->
 
