@@ -9,9 +9,9 @@
 
 > **Category:** Robotics
 
-> Simultaneous localization and mapping helps robots build maps while tracking position.
+> Path planning finds a route from a start point to a goal.
 
-_Last Updated: 23 December 2026_
+_Last Updated: 24 December 2026_
 
 <!--END_SECTION:ai-fact-->
 
