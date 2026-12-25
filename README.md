@@ -9,9 +9,9 @@
 
 > **Category:** Robotics
 
-> Path planning finds a route from a start point to a goal.
+> Computer vision helps robots identify objects, obstacles, and locations.
 
-_Last Updated: 24 December 2026_
+_Last Updated: 25 December 2026_
 
 <!--END_SECTION:ai-fact-->
 
