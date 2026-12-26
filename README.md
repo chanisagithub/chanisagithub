@@ -7,11 +7,11 @@
 
 ### 🧠 AI Insight
 
-> **Category:** Robotics
+> **Category:** Autonomous Systems
 
-> Computer vision helps robots identify objects, obstacles, and locations.
+> Autonomous vehicles combine sensors, prediction, planning, and control.
 
-_Last Updated: 25 December 2026_
+_Last Updated: 26 December 2026_
 
 <!--END_SECTION:ai-fact-->
 
