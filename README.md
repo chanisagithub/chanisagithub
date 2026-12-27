@@ -9,9 +9,9 @@
 
 > **Category:** Autonomous Systems
 
-> Autonomous vehicles combine sensors, prediction, planning, and control.
+> Sensor fusion combines data from multiple sensors into a single estimate.
 
-_Last Updated: 26 December 2026_
+_Last Updated: 27 December 2026_
 
 <!--END_SECTION:ai-fact-->
 
