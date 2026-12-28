@@ -9,9 +9,9 @@
 
 > **Category:** Autonomous Systems
 
-> Sensor fusion combines data from multiple sensors into a single estimate.
+> Lidar measures distance by timing reflected laser pulses.
 
-_Last Updated: 27 December 2026_
+_Last Updated: 28 December 2026_
 
 <!--END_SECTION:ai-fact-->
 
