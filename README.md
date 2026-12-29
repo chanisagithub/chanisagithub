@@ -9,9 +9,9 @@
 
 > **Category:** Autonomous Systems
 
-> Lidar measures distance by timing reflected laser pulses.
+> Control systems turn planned actions into steering, braking, or movement commands.
 
-_Last Updated: 28 December 2026_
+_Last Updated: 29 December 2026_
 
 <!--END_SECTION:ai-fact-->
 
