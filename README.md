@@ -7,11 +7,11 @@
 
 ### 🧠 AI Insight
 
-> **Category:** Autonomous Systems
+> **Category:** Knowledge
 
-> Control systems turn planned actions into steering, braking, or movement commands.
+> Knowledge graphs represent entities and relationships as connected nodes and edges.
 
-_Last Updated: 29 December 2026_
+_Last Updated: 30 December 2026_
 
 <!--END_SECTION:ai-fact-->
 
