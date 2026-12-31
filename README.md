@@ -9,9 +9,9 @@
 
 > **Category:** Knowledge
 
-> Knowledge graphs represent entities and relationships as connected nodes and edges.
+> Ontologies define concepts and relationships in a domain.
 
-_Last Updated: 30 December 2026_
+_Last Updated: 31 December 2026_
 
 <!--END_SECTION:ai-fact-->
 
