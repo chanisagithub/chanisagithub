@@ -9,9 +9,9 @@
 
 > **Category:** Knowledge
 
-> Ontologies define concepts and relationships in a domain.
+> Reasoning systems can infer new facts from stored rules and relationships.
 
-_Last Updated: 31 December 2026_
+_Last Updated: 01 January 2027_
 
 <!--END_SECTION:ai-fact-->
 
