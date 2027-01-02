@@ -7,11 +7,11 @@
 
 ### 🧠 AI Insight
 
-> **Category:** Knowledge
+> **Category:** Multimodal AI
 
-> Reasoning systems can infer new facts from stored rules and relationships.
+> Multimodal models process more than one data type, such as text and images.
 
-_Last Updated: 01 January 2027_
+_Last Updated: 02 January 2027_
 
 <!--END_SECTION:ai-fact-->
 
